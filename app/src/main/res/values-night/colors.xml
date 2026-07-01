@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pokédex 팔레트(다크). Compose ui/theme/Color.kt의 D* 값과 일치. -->
+    <color name="pokedex_primary">#FFB4AB</color>
+    <color name="pokedex_primary_container">#93000D</color>
+    <color name="pokedex_on_primary_container">#FFDAD5</color>
+    <color name="pokedex_surface">#111316</color>
+    <color name="pokedex_surface_container">#1F1F23</color>
+    <color name="pokedex_surface_container_high">#2A2A2D</color>
+    <color name="pokedex_on_surface">#E2E2E6</color>
+    <color name="pokedex_on_surface_variant">#C4C6CF</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pokédex 팔레트(라이트). Compose ui/theme/Color.kt와 값 일치. 다크는 values-night/colors.xml -->
+    <color name="pokedex_primary">#C1121F</color>
+    <color name="pokedex_primary_container">#FFDAD5</color>
+    <color name="pokedex_on_primary_container">#410004</color>
+    <color name="pokedex_surface">#FCFCFF</color>
+    <color name="pokedex_surface_container">#EEEEF1</color>
+    <color name="pokedex_surface_container_high">#E8E8EB</color>
+    <color name="pokedex_on_surface">#1A1C1E</color>
+    <color name="pokedex_on_surface_variant">#44474E</color>
+</resources>

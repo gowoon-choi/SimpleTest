@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <data>
+        <import type="com.gowoon.simpletest.ui.detail.util.DetailFormatKt" />
+
+        <variable
+            name="type"
+            type="String" />
+    </data>
+
+    <TextView
+        android:id="@+id/chipText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="6dp"
+        android:background="@drawable/bg_type_chip"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp"
+        android:text="@{DetailFormatKt.typeNameKo(type)}"
+        android:textColor="@color/pokedex_on_surface"
+        android:textSize="13sp" />
+</layout>
