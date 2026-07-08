@@ -1,6 +1,6 @@
 package com.gowoon.simpletest.data.mapper
 
-import com.gowoon.simpletest.data.local.FavoriteEntity
+import com.gowoon.simpletest.core.database.FavoriteEntity
 import com.gowoon.simpletest.core.network.dto.PokemonDetailDto
 import com.gowoon.simpletest.core.network.dto.PokemonListResultDto
 import com.gowoon.simpletest.core.model.FavoriteItem

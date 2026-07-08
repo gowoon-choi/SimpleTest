@@ -1,9 +1,9 @@
-package com.gowoon.simpletest.di
+package com.gowoon.simpletest.core.database.di
 
 import android.content.Context
 import androidx.room.Room
-import com.gowoon.simpletest.data.local.FavoriteDao
-import com.gowoon.simpletest.data.local.SimpleTestDatabase
+import com.gowoon.simpletest.core.database.FavoriteDao
+import com.gowoon.simpletest.core.database.SimpleTestDatabase
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

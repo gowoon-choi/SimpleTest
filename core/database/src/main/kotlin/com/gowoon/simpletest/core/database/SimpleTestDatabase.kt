@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.data.local
+package com.gowoon.simpletest.core.database
 
 import androidx.room.Database
 import androidx.room.RoomDatabase
