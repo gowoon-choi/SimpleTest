@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.components
+package com.gowoon.simpletest.core.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -27,7 +27,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
-import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
 import com.gowoon.simpletest.core.designsystem.theme.SimpleTestTheme
 

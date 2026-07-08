@@ -7,17 +7,11 @@
     <string name="tab_list">목록</string>
     <string name="tab_favorites">좋아요</string>
 
-    <string name="action_retry">다시 시도</string>
     <string name="favorites_empty">좋아요한 포켓몬이 없어요</string>
     <string name="error_list_load">목록을 불러오지 못했어요.</string>
     <string name="error_list_append">더 불러오기 실패 · 다시 시도</string>
     <string name="error_detail_load">상세 정보를 불러오지 못했어요.</string>
 
-    <string name="cd_favorite">좋아요</string>
-    <string name="cd_unfavorite">좋아요 취소</string>
-    <string name="cd_back">뒤로</string>
-
-    <string name="dex_number">#%1$04d</string>
     <string name="detail_height_label">키</string>
     <string name="detail_weight_label">몸무게</string>
     <string name="detail_stats_title">능력치</string>

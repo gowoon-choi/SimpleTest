@@ -21,11 +21,12 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.load
 import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
+import com.gowoon.simpletest.core.ui.R as UiR
 import com.gowoon.simpletest.databinding.DetailContentBinding
 import com.gowoon.simpletest.databinding.ItemStatBinding
 import com.gowoon.simpletest.databinding.ItemTypeChipBinding
-import com.gowoon.simpletest.ui.components.ErrorView
-import com.gowoon.simpletest.ui.components.LoadingView
+import com.gowoon.simpletest.core.ui.ErrorView
+import com.gowoon.simpletest.core.ui.LoadingView
 import androidx.compose.ui.viewinterop.AndroidViewBinding
 import com.gowoon.simpletest.core.model.PokemonDetail
 import com.gowoon.simpletest.ui.detail.util.DetailUiState
@@ -49,7 +50,7 @@ fun DetailScreen(
                     IconButton(onClick = onBack) {
                         Icon(
                             painter = painterResource(DesignSystemR.drawable.ic_arrow_back),
-                            contentDescription = stringResource(R.string.cd_back),
+                            contentDescription = stringResource(UiR.string.cd_back),
                         )
                     }
                 },
@@ -62,7 +63,7 @@ fun DetailScreen(
                                     else DesignSystemR.drawable.ic_favorite_border,
                                 ),
                                 contentDescription = stringResource(
-                                    if (success.isFavorite) R.string.cd_unfavorite else R.string.cd_favorite,
+                                    if (success.isFavorite) UiR.string.cd_unfavorite else UiR.string.cd_favorite,
                                 ),
                                 tint = if (success.isFavorite) MaterialTheme.colorScheme.primary
                                 else MaterialTheme.colorScheme.onSurfaceVariant,

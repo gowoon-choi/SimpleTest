@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.components
+package com.gowoon.simpletest.core.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -14,7 +14,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import com.gowoon.simpletest.R
 
 @Composable
 fun LoadingView(modifier: Modifier = Modifier) {

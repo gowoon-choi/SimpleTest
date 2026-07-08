@@ -20,8 +20,8 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.material3.MaterialTheme
 import com.gowoon.simpletest.R
-import com.gowoon.simpletest.ui.components.EmptyView
-import com.gowoon.simpletest.ui.components.PokemonRow
+import com.gowoon.simpletest.core.ui.EmptyView
+import com.gowoon.simpletest.core.ui.PokemonRow
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

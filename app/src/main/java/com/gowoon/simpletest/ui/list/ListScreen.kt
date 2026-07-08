@@ -25,9 +25,9 @@ import androidx.paging.LoadState
 import androidx.paging.compose.collectAsLazyPagingItems
 import androidx.paging.compose.itemKey
 import com.gowoon.simpletest.R
-import com.gowoon.simpletest.ui.components.ErrorView
-import com.gowoon.simpletest.ui.components.LoadingView
-import com.gowoon.simpletest.ui.components.PokemonRow
+import com.gowoon.simpletest.core.ui.ErrorView
+import com.gowoon.simpletest.core.ui.LoadingView
+import com.gowoon.simpletest.core.ui.PokemonRow
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
