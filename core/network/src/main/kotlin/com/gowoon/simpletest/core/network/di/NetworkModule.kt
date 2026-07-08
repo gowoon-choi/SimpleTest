@@ -1,6 +1,6 @@
-package com.gowoon.simpletest.di
+package com.gowoon.simpletest.core.network.di
 
-import com.gowoon.simpletest.data.remote.PokeApiService
+import com.gowoon.simpletest.core.network.PokeApiService
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn

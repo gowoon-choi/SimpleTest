@@ -1,7 +1,7 @@
-package com.gowoon.simpletest.data.remote
+package com.gowoon.simpletest.core.network
 
-import com.gowoon.simpletest.data.remote.dto.PokemonDetailDto
-import com.gowoon.simpletest.data.remote.dto.PokemonListResponseDto
+import com.gowoon.simpletest.core.network.dto.PokemonDetailDto
+import com.gowoon.simpletest.core.network.dto.PokemonListResponseDto
 import retrofit2.http.GET
 import retrofit2.http.Path
 import retrofit2.http.Query

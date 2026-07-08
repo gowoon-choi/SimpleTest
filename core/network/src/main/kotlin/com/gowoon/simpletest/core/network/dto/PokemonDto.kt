@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.data.remote.dto
+package com.gowoon.simpletest.core.network.dto
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

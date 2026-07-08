@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.data.remote
+package com.gowoon.simpletest.core.network
 
 import androidx.paging.PagingSource
 import androidx.paging.PagingState
