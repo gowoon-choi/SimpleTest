@@ -3,10 +3,10 @@ package com.gowoon.simpletest.data.mapper
 import com.gowoon.simpletest.data.local.FavoriteEntity
 import com.gowoon.simpletest.data.remote.dto.PokemonDetailDto
 import com.gowoon.simpletest.data.remote.dto.PokemonListResultDto
-import com.gowoon.simpletest.model.FavoriteItem
-import com.gowoon.simpletest.model.PokemonDetail
-import com.gowoon.simpletest.model.PokemonListItem
-import com.gowoon.simpletest.model.StatItem
+import com.gowoon.simpletest.core.model.FavoriteItem
+import com.gowoon.simpletest.core.model.PokemonDetail
+import com.gowoon.simpletest.core.model.PokemonListItem
+import com.gowoon.simpletest.core.model.StatItem
 
 fun officialArtworkUrl(id: Int): String =
     "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/$id.png"

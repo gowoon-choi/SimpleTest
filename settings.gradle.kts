@@ -25,4 +25,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "SimpleTest"
 include(":app")
- 
+include(":core:model")

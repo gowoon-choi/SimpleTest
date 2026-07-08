@@ -6,8 +6,8 @@ import androidx.paging.PagingData
 import com.gowoon.simpletest.data.mapper.toDetail
 import com.gowoon.simpletest.data.remote.PokeApiService
 import com.gowoon.simpletest.data.remote.PokemonPagingSource
-import com.gowoon.simpletest.model.PokemonDetail
-import com.gowoon.simpletest.model.PokemonListItem
+import com.gowoon.simpletest.core.model.PokemonDetail
+import com.gowoon.simpletest.core.model.PokemonListItem
 import kotlinx.coroutines.flow.Flow
 import javax.inject.Inject
 import javax.inject.Singleton

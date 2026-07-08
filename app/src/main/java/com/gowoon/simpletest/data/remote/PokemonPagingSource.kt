@@ -3,7 +3,7 @@ package com.gowoon.simpletest.data.remote
 import androidx.paging.PagingSource
 import androidx.paging.PagingState
 import com.gowoon.simpletest.data.mapper.toListItem
-import com.gowoon.simpletest.model.PokemonListItem
+import com.gowoon.simpletest.core.model.PokemonListItem
 
 class PokemonPagingSource(
     private val api: PokeApiService,

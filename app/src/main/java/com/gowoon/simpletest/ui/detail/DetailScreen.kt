@@ -26,7 +26,7 @@ import com.gowoon.simpletest.databinding.ItemTypeChipBinding
 import com.gowoon.simpletest.ui.components.ErrorView
 import com.gowoon.simpletest.ui.components.LoadingView
 import androidx.compose.ui.viewinterop.AndroidViewBinding
-import com.gowoon.simpletest.model.PokemonDetail
+import com.gowoon.simpletest.core.model.PokemonDetail
 import com.gowoon.simpletest.ui.detail.util.DetailUiState
 
 @OptIn(ExperimentalMaterial3Api::class)

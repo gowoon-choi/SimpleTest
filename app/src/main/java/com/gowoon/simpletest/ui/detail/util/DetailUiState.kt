@@ -1,6 +1,6 @@
 package com.gowoon.simpletest.ui.detail.util
 
-import com.gowoon.simpletest.model.PokemonDetail
+import com.gowoon.simpletest.core.model.PokemonDetail
 
 sealed interface DetailUiState {
     data object Loading : DetailUiState

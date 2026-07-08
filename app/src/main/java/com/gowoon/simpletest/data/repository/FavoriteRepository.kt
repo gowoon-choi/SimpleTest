@@ -3,7 +3,7 @@ package com.gowoon.simpletest.data.repository
 import com.gowoon.simpletest.data.local.FavoriteDao
 import com.gowoon.simpletest.data.local.FavoriteEntity
 import com.gowoon.simpletest.data.mapper.toFavoriteItem
-import com.gowoon.simpletest.model.FavoriteItem
+import com.gowoon.simpletest.core.model.FavoriteItem
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import javax.inject.Inject

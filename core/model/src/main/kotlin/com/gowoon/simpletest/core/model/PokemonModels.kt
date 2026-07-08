@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.model
+package com.gowoon.simpletest.core.model
 
 data class PokemonListItem(
     val id: Int,

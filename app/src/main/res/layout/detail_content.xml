@@ -6,7 +6,7 @@
 
         <variable
             name="detail"
-            type="com.gowoon.simpletest.model.PokemonDetail" />
+            type="com.gowoon.simpletest.core.model.PokemonDetail" />
     </data>
 
     <ScrollView
