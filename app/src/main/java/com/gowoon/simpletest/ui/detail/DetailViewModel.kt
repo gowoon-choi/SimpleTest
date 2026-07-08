@@ -4,8 +4,8 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.navigation.toRoute
-import com.gowoon.simpletest.data.repository.FavoriteRepository
-import com.gowoon.simpletest.data.repository.PokemonRepository
+import com.gowoon.simpletest.core.data.repository.FavoriteRepository
+import com.gowoon.simpletest.core.data.repository.PokemonRepository
 import com.gowoon.simpletest.ui.detail.util.DetailUiState
 import com.gowoon.simpletest.ui.navigation.DetailRoute
 import dagger.hilt.android.lifecycle.HiltViewModel

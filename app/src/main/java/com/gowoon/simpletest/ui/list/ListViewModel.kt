@@ -3,8 +3,8 @@ package com.gowoon.simpletest.ui.list
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.paging.cachedIn
-import com.gowoon.simpletest.data.repository.FavoriteRepository
-import com.gowoon.simpletest.data.repository.PokemonRepository
+import com.gowoon.simpletest.core.data.repository.FavoriteRepository
+import com.gowoon.simpletest.core.data.repository.PokemonRepository
 import com.gowoon.simpletest.core.model.PokemonListItem
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.SharingStarted

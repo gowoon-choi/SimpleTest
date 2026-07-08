@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.data.mapper
+package com.gowoon.simpletest.core.data.mapper
 
 import com.gowoon.simpletest.core.database.FavoriteEntity
 import com.gowoon.simpletest.core.network.dto.PokemonDetailDto

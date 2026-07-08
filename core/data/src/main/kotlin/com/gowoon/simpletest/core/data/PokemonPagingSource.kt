@@ -1,9 +1,10 @@
-package com.gowoon.simpletest.core.network
+package com.gowoon.simpletest.core.data
 
 import androidx.paging.PagingSource
 import androidx.paging.PagingState
-import com.gowoon.simpletest.data.mapper.toListItem
+import com.gowoon.simpletest.core.data.mapper.toListItem
 import com.gowoon.simpletest.core.model.PokemonListItem
+import com.gowoon.simpletest.core.network.PokeApiService
 
 class PokemonPagingSource(
     private val api: PokeApiService,

@@ -1,11 +1,11 @@
-package com.gowoon.simpletest.data.repository
+package com.gowoon.simpletest.core.data.repository
 
 import androidx.paging.Pager
 import androidx.paging.PagingConfig
 import androidx.paging.PagingData
-import com.gowoon.simpletest.data.mapper.toDetail
+import com.gowoon.simpletest.core.data.mapper.toDetail
 import com.gowoon.simpletest.core.network.PokeApiService
-import com.gowoon.simpletest.core.network.PokemonPagingSource
+import com.gowoon.simpletest.core.data.PokemonPagingSource
 import com.gowoon.simpletest.core.model.PokemonDetail
 import com.gowoon.simpletest.core.model.PokemonListItem
 import kotlinx.coroutines.flow.Flow
