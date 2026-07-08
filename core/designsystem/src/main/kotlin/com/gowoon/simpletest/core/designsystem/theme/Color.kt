@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.theme
+package com.gowoon.simpletest.core.designsystem.theme
 
 import androidx.compose.ui.graphics.Color
 

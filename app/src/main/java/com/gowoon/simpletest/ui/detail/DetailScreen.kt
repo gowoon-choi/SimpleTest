@@ -20,6 +20,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.load
 import com.gowoon.simpletest.R
+import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
 import com.gowoon.simpletest.databinding.DetailContentBinding
 import com.gowoon.simpletest.databinding.ItemStatBinding
 import com.gowoon.simpletest.databinding.ItemTypeChipBinding
@@ -47,7 +48,7 @@ fun DetailScreen(
                 navigationIcon = {
                     IconButton(onClick = onBack) {
                         Icon(
-                            painter = painterResource(R.drawable.ic_arrow_back),
+                            painter = painterResource(DesignSystemR.drawable.ic_arrow_back),
                             contentDescription = stringResource(R.string.cd_back),
                         )
                     }
@@ -57,8 +58,8 @@ fun DetailScreen(
                         IconButton(onClick = viewModel::toggleFavorite) {
                             Icon(
                                 painter = painterResource(
-                                    if (success.isFavorite) R.drawable.ic_favorite_filled
-                                    else R.drawable.ic_favorite_border,
+                                    if (success.isFavorite) DesignSystemR.drawable.ic_favorite_filled
+                                    else DesignSystemR.drawable.ic_favorite_border,
                                 ),
                                 contentDescription = stringResource(
                                     if (success.isFavorite) R.string.cd_unfavorite else R.string.cd_favorite,

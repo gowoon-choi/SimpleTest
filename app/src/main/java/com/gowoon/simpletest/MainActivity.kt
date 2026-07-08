@@ -6,7 +6,7 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.Composable
 import com.gowoon.simpletest.ui.navigation.SimpleTestNavHost
-import com.gowoon.simpletest.ui.theme.SimpleTestTheme
+import com.gowoon.simpletest.core.designsystem.theme.SimpleTestTheme
 import dagger.hilt.android.AndroidEntryPoint
 
 @AndroidEntryPoint

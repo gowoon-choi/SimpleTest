@@ -28,7 +28,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import com.gowoon.simpletest.R
-import com.gowoon.simpletest.ui.theme.SimpleTestTheme
+import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
+import com.gowoon.simpletest.core.designsystem.theme.SimpleTestTheme
 
 @Composable
 fun PokemonRow(
@@ -83,7 +84,7 @@ fun PokemonRow(
         IconButton(onClick = onToggleFavorite, modifier = Modifier.size(48.dp)) {
             Icon(
                 painter = painterResource(
-                    if (isFavorite) R.drawable.ic_favorite_filled else R.drawable.ic_favorite_border,
+                    if (isFavorite) DesignSystemR.drawable.ic_favorite_filled else DesignSystemR.drawable.ic_favorite_border,
                 ),
                 contentDescription = stringResource(
                     if (isFavorite) R.string.cd_unfavorite else R.string.cd_favorite,

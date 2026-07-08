@@ -21,6 +21,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.gowoon.simpletest.R
+import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
 import com.gowoon.simpletest.ui.detail.DetailScreen
 import com.gowoon.simpletest.ui.favorites.FavoritesScreen
 import com.gowoon.simpletest.ui.list.ListScreen
@@ -32,7 +33,7 @@ fun SimpleTestNavHost() {
     val navController = rememberNavController()
     val tabs = listOf(
         TopLevelTab(ListRoute, R.string.tab_list, R.drawable.ic_home),
-        TopLevelTab(FavoritesRoute, R.string.tab_favorites, R.drawable.ic_favorite),
+        TopLevelTab(FavoritesRoute, R.string.tab_favorites, DesignSystemR.drawable.ic_favorite),
     )
 
     val backStackEntry by navController.currentBackStackEntryAsState()
