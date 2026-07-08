@@ -1,0 +1,5 @@
+<resources>
+    <string name="favorites_title">좋아요</string>
+    <string name="favorites_sort_caption">최근 누른 순</string>
+    <string name="favorites_empty">좋아요한 포켓몬이 없어요</string>
+</resources>

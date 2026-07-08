@@ -6,7 +6,4 @@ import kotlinx.serialization.Serializable
 object ListRoute
 
 @Serializable
-object FavoritesRoute
-
-@Serializable
 data class DetailRoute(val pokemonId: Int)

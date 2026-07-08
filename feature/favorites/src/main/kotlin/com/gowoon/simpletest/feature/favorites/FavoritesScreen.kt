@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.favorites
+package com.gowoon.simpletest.feature.favorites
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
@@ -19,7 +19,6 @@ import androidx.compose.ui.unit.dp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.material3.MaterialTheme
-import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.ui.EmptyView
 import com.gowoon.simpletest.core.ui.PokemonRow
 

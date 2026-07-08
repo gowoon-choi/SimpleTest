@@ -22,8 +22,9 @@ import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
+import com.gowoon.simpletest.feature.favorites.FavoritesRoute
+import com.gowoon.simpletest.feature.favorites.favoritesScreen
 import com.gowoon.simpletest.ui.detail.DetailScreen
-import com.gowoon.simpletest.ui.favorites.FavoritesScreen
 import com.gowoon.simpletest.ui.list.ListScreen
 
 private data class TopLevelTab(val route: Any, val labelRes: Int, val iconRes: Int)
@@ -82,9 +83,7 @@ fun SimpleTestNavHost() {
             composable<ListRoute> {
                 ListScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
             }
-            composable<FavoritesRoute> {
-                FavoritesScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
-            }
+            favoritesScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
             composable<DetailRoute> {
                 DetailScreen(onBack = { navController.popBackStack() })
             }

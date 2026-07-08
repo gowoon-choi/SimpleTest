@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.favorites
+package com.gowoon.simpletest.feature.favorites
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
