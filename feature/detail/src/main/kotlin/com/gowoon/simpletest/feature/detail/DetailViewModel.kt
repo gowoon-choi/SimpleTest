@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.detail
+package com.gowoon.simpletest.feature.detail
 
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
@@ -6,8 +6,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.navigation.toRoute
 import com.gowoon.simpletest.core.data.repository.FavoriteRepository
 import com.gowoon.simpletest.core.data.repository.PokemonRepository
-import com.gowoon.simpletest.ui.detail.util.DetailUiState
-import com.gowoon.simpletest.ui.navigation.DetailRoute
+import com.gowoon.simpletest.feature.detail.util.DetailUiState
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableSharedFlow

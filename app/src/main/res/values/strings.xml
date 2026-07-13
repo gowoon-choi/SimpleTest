@@ -3,12 +3,4 @@
 
     <string name="tab_list">목록</string>
     <string name="tab_favorites">좋아요</string>
-
-    <string name="error_detail_load">상세 정보를 불러오지 못했어요.</string>
-
-    <string name="detail_height_label">키</string>
-    <string name="detail_weight_label">몸무게</string>
-    <string name="detail_stats_title">능력치</string>
-    <string name="detail_height_value">%1$s m</string>
-    <string name="detail_weight_value">%1$s kg</string>
 </resources>

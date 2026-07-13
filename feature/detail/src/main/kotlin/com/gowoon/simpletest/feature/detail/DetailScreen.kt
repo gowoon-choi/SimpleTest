@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.detail
+package com.gowoon.simpletest.feature.detail
 
 import android.view.LayoutInflater
 import androidx.compose.foundation.layout.Box
@@ -19,17 +19,16 @@ import androidx.compose.ui.res.stringResource
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.load
-import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
 import com.gowoon.simpletest.core.ui.R as UiR
-import com.gowoon.simpletest.databinding.DetailContentBinding
-import com.gowoon.simpletest.databinding.ItemStatBinding
-import com.gowoon.simpletest.databinding.ItemTypeChipBinding
+import com.gowoon.simpletest.feature.detail.databinding.DetailContentBinding
+import com.gowoon.simpletest.feature.detail.databinding.ItemStatBinding
+import com.gowoon.simpletest.feature.detail.databinding.ItemTypeChipBinding
 import com.gowoon.simpletest.core.ui.ErrorView
 import com.gowoon.simpletest.core.ui.LoadingView
 import androidx.compose.ui.viewinterop.AndroidViewBinding
 import com.gowoon.simpletest.core.model.PokemonDetail
-import com.gowoon.simpletest.ui.detail.util.DetailUiState
+import com.gowoon.simpletest.feature.detail.util.DetailUiState
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

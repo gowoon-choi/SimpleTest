@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.detail.util
+package com.gowoon.simpletest.feature.detail.util
 
 import com.gowoon.simpletest.core.model.PokemonDetail
 

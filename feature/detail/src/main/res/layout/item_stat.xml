@@ -2,7 +2,7 @@
 <layout xmlns:android="http://schemas.android.com/apk/res/android">
 
     <data>
-        <import type="com.gowoon.simpletest.ui.detail.util.DetailFormatKt" />
+        <import type="com.gowoon.simpletest.feature.detail.util.DetailFormatKt" />
 
         <variable
             name="stat"

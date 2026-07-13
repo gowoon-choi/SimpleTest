@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.detail.util
+package com.gowoon.simpletest.feature.detail.util
 
 fun tenth(value: Int): String = (value / 10.0).toString()
 
