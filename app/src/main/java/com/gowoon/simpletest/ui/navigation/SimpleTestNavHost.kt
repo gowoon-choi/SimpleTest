@@ -24,8 +24,9 @@ import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.designsystem.R as DesignSystemR
 import com.gowoon.simpletest.feature.favorites.FavoritesRoute
 import com.gowoon.simpletest.feature.favorites.favoritesScreen
+import com.gowoon.simpletest.feature.list.ListRoute
+import com.gowoon.simpletest.feature.list.listScreen
 import com.gowoon.simpletest.ui.detail.DetailScreen
-import com.gowoon.simpletest.ui.list.ListScreen
 
 private data class TopLevelTab(val route: Any, val labelRes: Int, val iconRes: Int)
 
@@ -80,9 +81,7 @@ fun SimpleTestNavHost() {
                 .fillMaxSize()
                 .padding(innerPadding),
         ) {
-            composable<ListRoute> {
-                ListScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
-            }
+            listScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
             favoritesScreen(onPokemonClick = { id -> navController.navigate(DetailRoute(id)) })
             composable<DetailRoute> {
                 DetailScreen(onBack = { navController.popBackStack() })

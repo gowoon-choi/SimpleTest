@@ -1,12 +1,9 @@
 <resources>
     <string name="app_name">SimpleTest</string>
 
-    <string name="list_title">포켓몬 도감</string>
     <string name="tab_list">목록</string>
     <string name="tab_favorites">좋아요</string>
 
-    <string name="error_list_load">목록을 불러오지 못했어요.</string>
-    <string name="error_list_append">더 불러오기 실패 · 다시 시도</string>
     <string name="error_detail_load">상세 정보를 불러오지 못했어요.</string>
 
     <string name="detail_height_label">키</string>

@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.list
+package com.gowoon.simpletest.feature.list
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.WindowInsets
@@ -24,7 +24,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.paging.LoadState
 import androidx.paging.compose.collectAsLazyPagingItems
 import androidx.paging.compose.itemKey
-import com.gowoon.simpletest.R
 import com.gowoon.simpletest.core.ui.ErrorView
 import com.gowoon.simpletest.core.ui.LoadingView
 import com.gowoon.simpletest.core.ui.PokemonRow

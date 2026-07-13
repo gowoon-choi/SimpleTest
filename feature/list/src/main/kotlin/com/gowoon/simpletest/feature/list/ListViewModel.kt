@@ -1,4 +1,4 @@
-package com.gowoon.simpletest.ui.list
+package com.gowoon.simpletest.feature.list
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
